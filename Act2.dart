@@ -1,5 +1,5 @@
 void main (){
-  //activity2
+
   double result = calculatePerimeter(7, 0, true);
   print ('The perimeter  of the square is  ' + result.toString());
   

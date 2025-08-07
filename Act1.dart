@@ -1,5 +1,4 @@
 void main(){
-  //Activity 1
   String greeting =  "Welcome";
   dynamic user = "Alice";
   user = 25;
